@@ -1,4 +1,4 @@
-// Last updated: 27/09/2026, 22:30:07
+// Last updated: 08/12/2026, 15:51:27
 1class Solution {
 2    public int removeElement(int[] nums, int val) {
 3       int k=0;
@@ -11,3 +11,4 @@
 10       return k;
 11    }
 12}
+13       
