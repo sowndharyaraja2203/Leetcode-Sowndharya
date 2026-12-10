@@ -1,4 +1,4 @@
-// Last updated: 10/12/2026, 14:05:42
+// Last updated: 10/12/2026, 14:06:09
 1class Solution {
 2    public boolean isAnagram(String s, String t) {
 3        char[] ch=s.toCharArray();
