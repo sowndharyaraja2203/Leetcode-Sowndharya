@@ -1,4 +1,4 @@
-// Last updated: 11/12/2026, 21:47:30
+// Last updated: 11/12/2026, 21:49:03
 1class Solution {
 2    public boolean repeatedSubstringPattern(String s) {
 3        String doubled=s+s;
