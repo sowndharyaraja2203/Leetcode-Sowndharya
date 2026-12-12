@@ -1,4 +1,4 @@
-// Last updated: 22/09/2026, 22:21:45
+// Last updated: 12/12/2026, 12:37:05
 1class Solution {
 2    public void rotate(int[] nums, int k) {
 3        k=k%nums.length;
@@ -14,5 +14,7 @@
 13            left++;
 14            right--;
 15        }
-16    }
-17}
+16    
+17    }
+18}
+19       
