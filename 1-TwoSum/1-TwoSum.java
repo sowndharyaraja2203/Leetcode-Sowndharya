@@ -1,4 +1,4 @@
-// Last updated: 14/12/2026, 21:31:05
+// Last updated: 14/12/2026, 21:32:39
 1class Solution {
 2    public int[] twoSum(int[] nums, int target) {
 3        for(int i=0;i<nums.length;i++){
@@ -11,4 +11,3 @@
 10        return new int[0];
 11    }
 12}
-13    
