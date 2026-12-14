@@ -1,4 +1,4 @@
-// Last updated: 14/12/2026, 20:58:30
+// Last updated: 14/12/2026, 20:58:36
 1class Solution {
 2    public int maxProfit(int[] prices) {
 3       int minPrice=prices[0];
