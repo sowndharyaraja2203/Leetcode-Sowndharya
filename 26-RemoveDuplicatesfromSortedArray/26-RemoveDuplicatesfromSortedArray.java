@@ -1,4 +1,4 @@
-// Last updated: 15/12/2026, 21:24:33
+// Last updated: 15/12/2026, 21:26:27
 1class Solution {
 2    public int removeDuplicates(int[] nums) {
 3        int j=0;
@@ -11,4 +11,3 @@
 10        return j+1;
 11    }
 12}
-13      
