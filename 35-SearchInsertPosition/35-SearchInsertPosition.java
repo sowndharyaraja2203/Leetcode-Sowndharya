@@ -1,18 +1,12 @@
-// Last updated: 13/10/2026, 20:52:28
+// Last updated: 15/12/2026, 21:28:42
 1class Solution {
 2    public int searchInsert(int[] nums, int target) {
-3       int left=0;
-4       int right=nums.length-1;
-5       while(left<=right){
-6        int mid=left+(right-left)/2;
-7        if(nums[mid]==target){
-8            return mid;
-9        }else if(nums[mid]<target){
-10            left=mid+1;
-11        }else{
-12            right=mid-1;
-13        }
-14       }
-15       return left;
-16    }
-17}
+3        for(int i=0;i<nums.length;i++){
+4            if(nums[i]>=target){
+5                return i;
+6            }
+7        }
+8        return nums.length;
+9    }
+10}
+11        
