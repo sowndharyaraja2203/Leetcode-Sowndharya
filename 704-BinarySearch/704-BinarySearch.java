@@ -1,4 +1,4 @@
-// Last updated: 24/09/2026, 20:43:31
+// Last updated: 15/12/2026, 21:33:59
 1class Solution {
 2    public int search(int[] nums, int target) {
 3        int left=0;
