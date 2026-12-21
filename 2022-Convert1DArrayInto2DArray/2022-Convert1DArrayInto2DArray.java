@@ -1,4 +1,4 @@
-// Last updated: 21/12/2026, 11:18:54
+// Last updated: 21/12/2026, 11:19:43
 1class Solution {
 2    public int[][] construct2DArray(int[] original, int m, int n) {
 3        if(m*n !=original.length){
