@@ -1,4 +1,4 @@
-// Last updated: 21/12/2026, 12:21:23
+// Last updated: 21/12/2026, 12:22:54
 1class Solution {
 2    public int[][] transpose(int[][] matrix) {
 3        int m=matrix.length;
@@ -12,4 +12,3 @@
 11        return res;
 12    }
 13}
-14      
