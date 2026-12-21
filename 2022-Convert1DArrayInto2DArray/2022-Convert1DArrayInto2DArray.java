@@ -1,7 +1,7 @@
-// Last updated: 21/12/2026, 11:19:43
+// Last updated: 21/12/2026, 11:21:44
 1class Solution {
 2    public int[][] construct2DArray(int[] original, int m, int n) {
-3        if(m*n !=original.length){
+3        if(m*n!=original.length){
 4            return new int[0][0];
 5        }
 6        int[][] arr=new int[m][n];
@@ -11,7 +11,7 @@
 10                arr[i][j]=original[k];
 11                k++;
 12            }
-13        }        
+13        }
 14        return arr;
 15    }
 16}
