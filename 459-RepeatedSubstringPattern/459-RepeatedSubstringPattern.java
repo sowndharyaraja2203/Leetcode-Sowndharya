@@ -1,7 +1,7 @@
-// Last updated: 11/12/2026, 21:49:03
+// Last updated: 22/12/2026, 15:51:05
 1class Solution {
 2    public boolean repeatedSubstringPattern(String s) {
-3        String doubled=s+s;
-4        return doubled.substring(1,doubled.length()-1).contains(s);
+3        String d=s+s;
+4        return d.substring(1,d.length()-1).contains(s);
 5    }
 6}
