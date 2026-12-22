@@ -1,12 +1,13 @@
-// Last updated: 22/12/2026, 22:52:05
+// Last updated: 22/12/2026, 22:53:21
 1class Solution {
 2    public int numOfStrings(String[] patterns, String word) {
-3        int count=0;
+3        int c=0;
 4        for(int i=0;i<patterns.length;i++){
 5            if(word.contains(patterns[i])){
-6                count++;
+6                c++;
 7            }
 8        }
-9        return count;
+9        return c;
 10    }
 11}
+12      
