@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 14:30:41
+// Last updated: 22/12/2026, 14:36:56
 1class Solution {
 2    public boolean validPalindrome(String s) {
 3        int left=0,right=s.length()-1;
@@ -11,7 +11,7 @@
 10            }
 11        }
 12        return true;
-13    }      
+13    }   
 14    private boolean isPalindrome(String s, int left, int right) {
 15        while(left<right){
 16            if(s.charAt(left)!=s.charAt(right)){
@@ -23,4 +23,4 @@
 22        return true;
 23    }
 24}
-25
+25     
