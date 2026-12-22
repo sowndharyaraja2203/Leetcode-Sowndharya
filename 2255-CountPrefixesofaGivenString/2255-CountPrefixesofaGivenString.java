@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 23:10:43
+// Last updated: 22/12/2026, 23:11:45
 1class Solution {
 2    public int countPrefixes(String[] words, String s) {
 3        int count=0;
