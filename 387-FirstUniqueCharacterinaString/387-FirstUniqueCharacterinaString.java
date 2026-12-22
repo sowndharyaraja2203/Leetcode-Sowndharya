@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 11:20:35
+// Last updated: 22/12/2026, 11:23:13
 1class Solution {
 2    public int firstUniqChar(String s) {
 3        int[] arr=new int[26];
@@ -13,4 +13,3 @@
 12        return -1;
 13    }
 14}
-15        
