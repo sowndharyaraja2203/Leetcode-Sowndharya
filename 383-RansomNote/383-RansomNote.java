@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 11:37:05
+// Last updated: 22/12/2026, 11:40:12
 1class Solution {
 2    public boolean canConstruct(String ransomNote, String magazine) {
 3        int[] arr=new int[26];
