@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 16:24:09
+// Last updated: 22/12/2026, 16:27:15
 1class Solution {
 2    public String gcdOfStrings(String str1, String str2) {
 3        if(!(str1+str2).equals(str2+str1)){
@@ -11,6 +11,7 @@
 10        if(b==0){
 11            return a;
 12        }
-13        return gcd(b,a%b);       
+13        return gcd(b,a%b);
 14    }
 15}
+16        
