@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 23:04:00
+// Last updated: 22/12/2026, 23:05:27
 1class Solution {
 2    public int isPrefixOfWord(String sentence, String searchWord) {
 3        String[] words=sentence.split(" ");
