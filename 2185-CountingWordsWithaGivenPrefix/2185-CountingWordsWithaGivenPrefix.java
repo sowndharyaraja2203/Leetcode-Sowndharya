@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 23:07:28
+// Last updated: 22/12/2026, 23:08:32
 1class Solution {
 2    public int prefixCount(String[] words, String pref) {
 3        int count=0;
