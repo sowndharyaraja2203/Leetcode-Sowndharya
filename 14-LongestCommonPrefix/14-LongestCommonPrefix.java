@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 11:58:11
+// Last updated: 22/12/2026, 12:08:09
 1class Solution {
 2    public String longestCommonPrefix(String[] strs) {
 3        String prefix=strs[0];
@@ -13,3 +13,4 @@
 12        return prefix;
 13    }
 14}
+15      
